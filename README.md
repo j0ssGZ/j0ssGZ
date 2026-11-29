@@ -35,6 +35,13 @@ Based in **Pontevedra, Galicia, Spain**. Interested in conversations about **bac
 `Go` · `Vue` · `TypeScript` · `PostgreSQL` · `Docker` · `PWA`<br>
 **Status:** active development · [Visit the application ↗](https://parrot.laialabs.com) · [Source code](https://github.com/j0ssGZ/english-parrot-lab)
 
+### 💪 [Gymy](https://gymy.laialabs.com)
+
+**A mobile-first workout planning and tracking platform.** Part of **[Laia Labs](https://laialabs.com)**, Gymy combines reusable training routines, multi-week plans, workout logging, progress history and AI-assisted routine creation. Designed for use in the gym, with an installable PWA and a focus on offline-friendly workout flows.
+
+`PWA` · `Workout planning` · `Applied AI` · `Mobile-first`<br>
+**Status:** live application · [Visit Gymy ↗](https://gymy.laialabs.com)
+
 ### 🌙 [Le Joss's Dreamscape](https://dreamscape.laialabs.com/)
 
 <a href="projects/dreamscape.md"><img src="assets/dreamscape-card.svg" alt="Le Joss's Dreamscape — a world between familiar places and impossible possibilities." width="100%"></a>
